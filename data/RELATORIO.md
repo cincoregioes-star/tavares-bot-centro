@@ -1,8 +1,8 @@
 # TAVARES Bot — Auditoria técnica
 
-Gerado em UTC: 2026-11-23T22:43:23.755467+00:00
+Gerado em UTC: 2026-12-01T00:09:01.833328+00:00
 
-**Repositórios:** 88 | **Sem README na raiz:** 70 | **Sem index na raiz:** 9 | **Arquivados:** 0
+**Repositórios:** 91 | **Sem README na raiz:** 69 | **Sem index na raiz:** 8 | **Arquivados:** 0
 
 > A ausência de index.html ou README.md na raiz não prova defeito. Projetos podem ter outras estruturas.
 
@@ -35,6 +35,7 @@ Gerado em UTC: 2026-11-23T22:43:23.755467+00:00
 | [E-BOOK-ORIENTA-O-SOCIAL-QUE-CULTIVA-CIDADANIA](https://github.com/cincoregioes-star/E-BOOK-ORIENTA-O-SOCIAL-QUE-CULTIVA-CIDADANIA) | Não | Sim | Não | README.md ausente na raiz |
 | [e-book-orientador-social-](https://github.com/cincoregioes-star/e-book-orientador-social-) | Não | Não | Não | README.md ausente na raiz; index.html ausente na raiz (pode usar outra estrutura) |
 | [ebook-meu-quintal-produtivo-biomyra](https://github.com/cincoregioes-star/ebook-meu-quintal-produtivo-biomyra) | Sim | Sim | Não | — |
+| [ecossistema-matriz-rede-publica](https://github.com/cincoregioes-star/ecossistema-matriz-rede-publica) | Sim | Sim | Não | — |
 | [ed-fisica-teste](https://github.com/cincoregioes-star/ed-fisica-teste) | Não | Sim | Não | README.md ausente na raiz |
 | [enem-isca](https://github.com/cincoregioes-star/enem-isca) | Não | Sim | Não | README.md ausente na raiz |
 | [enem-plataforma](https://github.com/cincoregioes-star/enem-plataforma) | Não | Sim | Não | README.md ausente na raiz |
@@ -65,7 +66,6 @@ Gerado em UTC: 2026-11-23T22:43:23.755467+00:00
 | [isca-gabarito-max-morada-nova-](https://github.com/cincoregioes-star/isca-gabarito-max-morada-nova-) | Não | Sim | Não | README.md ausente na raiz |
 | [literatura-teste](https://github.com/cincoregioes-star/literatura-teste) | Não | Sim | Não | README.md ausente na raiz |
 | [matematica-teste](https://github.com/cincoregioes-star/matematica-teste) | Não | Sim | Não | README.md ausente na raiz |
-| [matriz-educacional](https://github.com/cincoregioes-star/matriz-educacional) | Não | Sim | Não | README.md ausente na raiz |
 | [memorial-digital-geneal-gico](https://github.com/cincoregioes-star/memorial-digital-geneal-gico) | Não | Sim | Não | README.md ausente na raiz |
 | [milmo-legacy-hub](https://github.com/cincoregioes-star/milmo-legacy-hub) | Sim | Sim | Não | — |
 | [minha-graduacao](https://github.com/cincoregioes-star/minha-graduacao) | Sim | Sim | Sim | — |
@@ -74,6 +74,8 @@ Gerado em UTC: 2026-11-23T22:43:23.755467+00:00
 | [pang-ia](https://github.com/cincoregioes-star/pang-ia) | Não | Não | Não | README.md ausente na raiz; index.html ausente na raiz (pode usar outra estrutura) |
 | [pangeia](https://github.com/cincoregioes-star/pangeia) | Sim | Sim | Não | — |
 | [PaySupport-Flow-Demo](https://github.com/cincoregioes-star/PaySupport-Flow-Demo) | Não | Sim | Não | README.md ausente na raiz |
+| [plenfund](https://github.com/cincoregioes-star/plenfund) | Sim | Sim | Não | — |
+| [plenurb](https://github.com/cincoregioes-star/plenurb) | Sim | Sim | Não | — |
 | [portal-neon](https://github.com/cincoregioes-star/portal-neon) | Não | Sim | Não | README.md ausente na raiz |
 | [portugues-teste](https://github.com/cincoregioes-star/portugues-teste) | Não | Sim | Não | README.md ausente na raiz |
 | [premium-gabarito-bancarias](https://github.com/cincoregioes-star/premium-gabarito-bancarias) | Não | Sim | Não | README.md ausente na raiz |
@@ -83,10 +85,11 @@ Gerado em UTC: 2026-11-23T22:43:23.755467+00:00
 | [reda-o-teste](https://github.com/cincoregioes-star/reda-o-teste) | Não | Sim | Não | README.md ausente na raiz |
 | [revisao-final-enem-teste](https://github.com/cincoregioes-star/revisao-final-enem-teste) | Não | Sim | Não | README.md ausente na raiz |
 | [sefaz-teste](https://github.com/cincoregioes-star/sefaz-teste) | Não | Sim | Não | README.md ausente na raiz |
+| [semear-spaece](https://github.com/cincoregioes-star/semear-spaece) | Sim | Sim | Não | — |
 | [simulado-analista-adm-isca](https://github.com/cincoregioes-star/simulado-analista-adm-isca) | Não | Sim | Não | README.md ausente na raiz |
 | [simulado-inss-gratis](https://github.com/cincoregioes-star/simulado-inss-gratis) | Não | Não | Não | README.md ausente na raiz; index.html ausente na raiz (pode usar outra estrutura) |
 | [simuladomax-inss-gratis](https://github.com/cincoregioes-star/simuladomax-inss-gratis) | Não | Sim | Não | README.md ausente na raiz |
-| [sistema-matriz-educacional](https://github.com/cincoregioes-star/sistema-matriz-educacional) | Não | Não | Não | README.md ausente na raiz; index.html ausente na raiz (pode usar outra estrutura) |
+| [simulados-combate-bullying](https://github.com/cincoregioes-star/simulados-combate-bullying) | Não | Sim | Não | README.md ausente na raiz |
 | [site-pdm-oficial](https://github.com/cincoregioes-star/site-pdm-oficial) | Não | Sim | Não | README.md ausente na raiz |
 | [site_noticias_beberibe_oficial](https://github.com/cincoregioes-star/site_noticias_beberibe_oficial) | Não | Não | Não | README.md ausente na raiz; index.html ausente na raiz (pode usar outra estrutura) |
 | [site_noticias_beberibe_oficial_2](https://github.com/cincoregioes-star/site_noticias_beberibe_oficial_2) | Não | Não | Não | README.md ausente na raiz; index.html ausente na raiz (pode usar outra estrutura) |
