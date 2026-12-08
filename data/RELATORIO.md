@@ -1,8 +1,8 @@
 # TAVARES Bot — Auditoria técnica
 
-Gerado em UTC: 2026-12-01T00:09:01.833328+00:00
+Gerado em UTC: 2026-12-08T00:34:20.228202+00:00
 
-**Repositórios:** 91 | **Sem README na raiz:** 69 | **Sem index na raiz:** 8 | **Arquivados:** 0
+**Repositórios:** 93 | **Sem README na raiz:** 69 | **Sem index na raiz:** 8 | **Arquivados:** 0
 
 > A ausência de index.html ou README.md na raiz não prova defeito. Projetos podem ter outras estruturas.
 
@@ -17,6 +17,7 @@ Gerado em UTC: 2026-12-01T00:09:01.833328+00:00
 | [album-dupla-exclusao-premium](https://github.com/cincoregioes-star/album-dupla-exclusao-premium) | Não | Sim | Sim | README.md ausente na raiz |
 | [album-feira--de-ciencias-ana-faco-](https://github.com/cincoregioes-star/album-feira--de-ciencias-ana-faco-) | Não | Sim | Não | README.md ausente na raiz |
 | [album-profissoes-projeto-de-vida](https://github.com/cincoregioes-star/album-profissoes-projeto-de-vida) | Sim | Sim | Sim | — |
+| [album-reino-do-respeito](https://github.com/cincoregioes-star/album-reino-do-respeito) | Sim | Sim | Sim | — |
 | [amalista-adm-premium](https://github.com/cincoregioes-star/amalista-adm-premium) | Não | Sim | Não | README.md ausente na raiz |
 | [artes-teste](https://github.com/cincoregioes-star/artes-teste) | Não | Sim | Não | README.md ausente na raiz |
 | [atualidades-teste](https://github.com/cincoregioes-star/atualidades-teste) | Não | Sim | Não | README.md ausente na raiz |
@@ -40,6 +41,7 @@ Gerado em UTC: 2026-12-01T00:09:01.833328+00:00
 | [enem-isca](https://github.com/cincoregioes-star/enem-isca) | Não | Sim | Não | README.md ausente na raiz |
 | [enem-plataforma](https://github.com/cincoregioes-star/enem-plataforma) | Não | Sim | Não | README.md ausente na raiz |
 | [enem-premium-2026](https://github.com/cincoregioes-star/enem-premium-2026) | Não | Sim | Não | README.md ausente na raiz |
+| [ensinomeu-ia](https://github.com/cincoregioes-star/ensinomeu-ia) | Sim | Sim | Não | — |
 | [espanhol-teste](https://github.com/cincoregioes-star/espanhol-teste) | Não | Sim | Não | README.md ausente na raiz |
 | [filosofia-teste](https://github.com/cincoregioes-star/filosofia-teste) | Não | Sim | Não | README.md ausente na raiz |
 | [fisica-teste](https://github.com/cincoregioes-star/fisica-teste) | Não | Sim | Não | README.md ausente na raiz |

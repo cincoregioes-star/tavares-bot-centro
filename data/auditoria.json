@@ -1,7 +1,7 @@
 {
-  "gerado_em": "2026-12-01T00:09:01.833328+00:00",
+  "gerado_em": "2026-12-08T00:34:20.228202+00:00",
   "usuario": "cincoregioes-star",
-  "total": 91,
+  "total": 93,
   "sem_readme_raiz": 69,
   "sem_index_raiz": 8,
   "arquivados": 0,
@@ -24,7 +24,7 @@
       "nome": "album-combate-bullying",
       "url": "https://github.com/cincoregioes-star/album-combate-bullying",
       "descricao": null,
-      "atualizado": "2026-11-30T16:32:50Z",
+      "atualizado": "2026-12-03T19:50:16Z",
       "arquivado": false,
       "branch": "main",
       "readme_raiz": true,
@@ -117,6 +117,18 @@
       "url": "https://github.com/cincoregioes-star/album-profissoes-projeto-de-vida",
       "descricao": null,
       "atualizado": "2026-11-23T20:51:08Z",
+      "arquivado": false,
+      "branch": "main",
+      "readme_raiz": true,
+      "index_raiz": true,
+      "workflows": true,
+      "alertas": []
+    },
+    {
+      "nome": "album-reino-do-respeito",
+      "url": "https://github.com/cincoregioes-star/album-reino-do-respeito",
+      "descricao": null,
+      "atualizado": "2026-12-06T23:32:19Z",
       "arquivado": false,
       "branch": "main",
       "readme_raiz": true,
@@ -432,6 +444,18 @@
       "alertas": [
         "README.md ausente na raiz"
       ]
+    },
+    {
+      "nome": "ensinomeu-ia",
+      "url": "https://github.com/cincoregioes-star/ensinomeu-ia",
+      "descricao": null,
+      "atualizado": "2026-12-04T11:00:39Z",
+      "arquivado": false,
+      "branch": "main",
+      "readme_raiz": true,
+      "index_raiz": true,
+      "workflows": false,
+      "alertas": []
     },
     {
       "nome": "espanhol-teste",
@@ -1208,7 +1232,7 @@
       "nome": "tavares-bot-centro",
       "url": "https://github.com/cincoregioes-star/tavares-bot-centro",
       "descricao": null,
-      "atualizado": "2026-11-23T22:43:24Z",
+      "atualizado": "2026-12-01T00:09:03Z",
       "arquivado": false,
       "branch": "main",
       "readme_raiz": true,
